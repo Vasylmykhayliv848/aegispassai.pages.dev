@@ -101,3 +101,25 @@ Cybersecurity & Software Development
 ## License
 
 MIT License
+
+🇺🇦 Українською
+## Статус проєкту
+
+🚧 Проєкт активно розробляється та постійно вдосконалюється.
+
+Я регулярно додаю нові функції, покращую інтерфейс користувача, підвищую рівень безпеки та розширюю можливості AegisPassAI.
+
+Поточна версія є робочим прототипом, який поступово розвивається до повноцінного менеджера паролів із підтримкою Passkeys, AI Security Assistant, Email Aliases, Backup & Restore, багатомовності та інших сучасних функцій.
+
+Заплановані регулярні оновлення та подальша модернізація проєкту.
+
+🇬🇧 English
+## Project Status
+
+🚧 This project is under active development and continuous improvement.
+
+I regularly add new features, improve the user experience, enhance security mechanisms, and expand the overall functionality of AegisPassAI.
+
+The current version represents a working prototype that is gradually evolving into a full-featured password manager with Passkeys, AI Security Assistant, Email Aliases, Backup & Restore, multilingual support, and other modern security features.
+
+Regular updates and ongoing improvements are planned.
